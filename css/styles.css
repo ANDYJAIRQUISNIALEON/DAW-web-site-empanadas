@@ -1,0 +1,605 @@
+:root {
+  /*pseudolementos para crear variables personalizadas tambien conocidos como custom properties*/
+  --verde: #59a12f;
+  --oscuro: #000000;
+  --primario: #000000;
+  --secundario: #c9a509;
+  --gris: #aaaaaa;
+  --verdeclaro: #59a12f91;
+  --verdemasclaro: #59a12f44;
+}
+
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+/*El 62.5% hace que la base se vuelva 10px.
+Porque así 1rem ≈ 10px y es más fácil calcular tamaños.*/
+
+/*evita que el padding 
+y el borde aumenten el tamaño total del elemento.*/
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  font-size: 16px;
+  font-family: "Krub", sans-serif; /*colocarlo aca para que aplique a todo*/
+  background-image: linear-gradient(
+    to top,
+    #dfe9f3 0%,
+    var(--verde) 100%
+  ); /* to right to bottom to left*/
+}
+/*
+@media (min-width: 480px) { aproximadamente a un telefono movil
+  body {
+    background-color: blue;
+  }
+}
+*/
+/*
+@media (min-width: 768px) { aproximadamente es una tablet
+  body {
+    background-color: red;
+  }
+}*/
+
+.titulo {
+  /*no inicien con numeros una clase*/
+  text-align: center;
+  font-size: 4rem;
+  color: var(--primario);
+  /*font-family: "Times New Roman", Times, serif;*/ /*fuentes seguras*/
+}
+
+.titulo span {
+  font-size: 2rem;
+}
+
+.contenedor {
+  width: 120rem;
+  margin-top: 0rem;
+  margin-bottom: 0rem;
+  margin-right: auto;
+  margin-left: auto;
+  /*margin: 0 auto 0 auto;
+  margin: 0 auto;*/
+}
+.sombra {
+  box-shadow: 0px 5px 15px -3px #707070;
+  background-color: var(--verde);
+  padding: 2rem;
+  border-radius: 1rem;
+  margin-top: 2rem;
+}
+.nav-bg {
+  background-color: var(--secundario);
+}
+
+.navegacion-principal {
+  display: flex;
+  flex-direction: column; /*por defecto es row*/
+  /*align items: center; el justify para las columnas*/
+}
+
+
+@media (min-width: 480px) {
+}
+
+@media (min-width: 768px) {
+  .navegacion-principal {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1140px) {
+}
+
+@media (min-width: 1400px) {
+}
+
+.navegacion-principal a {
+  /*background-color: var(--primario);
+  display: inline; si se pone block se pone hacia abajo*/
+  display: block;
+  text-align: center;
+  color: var(--oscuro);
+  text-decoration: none;
+  padding: 1rem;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.navegacion-principal a:hover {
+  background-color: var(--verdeclaro);
+  color: var(--oscuro);
+}
+
+.hero {
+  background-image: url(../imagenes/empanadas.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  height: 450px;
+  padding: 20px;
+  position: relative;
+}
+
+.centrada {
+   display: block;
+   margin: 0 auto;
+  }
+
+.negrita {
+  font-size: 1.25rem;
+  font-weight: bold; /* opcional */
+}
+
+.navegacion-principal a.activo { 
+  color: var(--oscuro);
+}
+
+.centrar-boton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.btn-menu {
+  background-color: var(--secundario); 
+  color: black;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 0.8rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+}
+
+.btn-menu:hover {
+  background-color: var(--secundario); 
+  color: var(--oscuro);
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 14px rgba(0,0,0,0.35);
+}
+
+.btn-menu:active {
+  transform: translateY(-1px);
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+}
+
+.contenido-hero {
+  position: absolute;
+  /* background-color: rgba(0, 0, 0, 0.7); */
+  background-color: rgb(0 0 0 /70%);
+  width: 100%;
+  height: 100%;
+  bottom: 0;
+  top: 0;
+  right: 0;
+  left: 0;
+
+  /*alinear horizontal y vertical*/
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contenido-hero p {
+  color: var(--verde);
+}
+
+h1 {
+  font-size: 3.8rem;
+}
+h2 {
+  font-size: 2.8rem;
+
+}
+h3 {
+  font-size: 1.8rem;
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+}
+
+.lenguaje {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lenguaje h3 {
+  color: var(--secundario);
+  font-weight: normal;
+}
+
+.lenguaje p {
+  line-height: 1.5;
+  text-align: justify;
+  color: #ffffff;
+}
+
+.lenguaje .iconos {
+  height: 16rem;
+  width: 16rem;
+  background-color: #000000;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.lenguajes,
+.navegacion-principal,
+.formulario {
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
+.social-icon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin:0%;
+  padding: 0.5rem;
+  flex-wrap: wrap;
+}
+.icon-elem{
+  list-style: none;
+}
+
+.icon{
+  color: #1877F2;
+  font-size: 32px;
+  display: inline-block;
+  margin: 0 10px;
+  transition: 0.5s;
+}
+.icon :hover{
+  transform: translateY(-10px);
+}
+.icon-instagram{
+  font-size: 32px;
+  color: #E4405F;
+  display: inline-block;
+  margin: 0 10px;
+  transition: 0.5s;
+}
+.icon-instagram:hover{
+  transform: translateY(-10px);
+}
+
+.menu{
+  display: flex;
+  justify-content: center;
+  position: relative;
+  align-items: center;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+.text{
+  color: white;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.menu-icon {
+  color:#000000;
+  opacity: 0.7;
+  font-size: 15px;
+  font-weight: bold;
+  font-size: 15px;
+  display: inline-block;
+  text-decoration: none;
+  opacity: 0.75;
+  transition: 0.5s;
+  padding: 0.8rem;
+}
+.menu-icon:hover {
+  color: white;
+}
+.footer {
+  margin-top: 4.5rem;
+  text-align: center;
+  position: relative;
+
+  width: 100%;
+  padding: 2rem 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.60),
+    rgba(89, 161, 47, 0.05)
+  );
+  border: none;       /* sin línea */
+  border-radius: 0;   /* sin bordes redondeados */
+  
+}
+
+
+@media (min-width: 768px) {
+  .lenguajes {
+    display: grid;
+    /*grid-template-columns: 300px 300px;*/
+    /*grid-template-rows: 200px 800px;*/
+    /*grid-template-columns: 25% 25% 25% 25%;*/
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 3rem; /*poner espacio entre columnas*/
+    /*grid-template-columns: repeat(4, 1fr);*/
+
+    /* filas / columnas */
+    /*grid: 200px 800px / 300px 300px;*/
+  }
+}
+/* 1) Contenedor fluido (crítico) */
+.contenedor {
+  width: min(100% - 2rem, 120rem);
+  margin-inline: auto;
+}
+
+/* 3) Hero adaptable (opcional pero recomendado) */
+.hero {
+  min-height: clamp(260px, 45vh, 520px);
+}
+
+/* 4) Grid “Lenguajes” más progresivo */
+@media (min-width: 768px) {
+  .lenguajes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+@media (min-width: 1024px) {
+  .lenguajes {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+  }
+}
+
+/* 5) Navbar (mejor tap target) */
+.navegacion-principal a {
+  padding: 1rem 1.25rem;
+
+}
+.navegacion-principal a:hover {
+  color: #ffffff;
+
+}
+/*APARTADO MENU*/
+
+.productos-container {
+  display: flex;
+  gap: 20px; /* espacio entre productos */
+  justify-content: center; /* centrar los productos en la fila */
+  flex-wrap: wrap; /* si no caben en pantalla, se van a la siguiente fila */
+}
+.productos-container .producto img {
+  width: 200px;        /* ancho fijo */
+  height: 170px;       /* alto fijo */
+  object-fit: cover;   /* evita deformación, recorta si es necesario */
+  border-radius: 10px; /* opcional: bordes redondeados */
+  display: block;
+  margin: 0 auto;      /* centra la imagen */
+}
+
+.producto {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px; /* ancho fijo para que queden alineados */
+  text-align: center;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+  background-color: var(--gris);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.producto h3 {
+  margin: 10px 0 5px;
+}
+
+.producto p {
+  margin: 5px 0;
+}
+.precio {
+  font-weight: bold;
+  color: #d80700;
+  margin-bottom: 10px;
+}
+
+/* APARTADO CONTACTO*/
+
+/* Titulo centrado */
+.titulo-seccion {
+  text-align: center;
+  margin-bottom: 4rem;
+
+}
+.titulo-seccion-dos{
+  text-align: center;
+  margin-top: 4rem;
+}
+/* 1) TEXTO IZQUIERDA — FORMULARIO DERECHA */
+.fila-contacto {
+  display: flex;
+  justify-content:center;
+  align-items: flex-start;
+  gap: 40px;
+}
+.texto-contacto {
+  margin-top: 1.5rem;
+  flex: 1;
+  font-size: 18px;
+  text-align: center;
+  line-height: 1.5;
+  color: white;
+  align-items: center;
+}
+
+/* FORMULARIO */
+.iconos-contacto{
+  display: flex;
+  justify-content: center;
+}
+.formulario {
+  background-color: var(--gris);
+  width: min(
+    60rem,
+    100%
+  ); /*utiliza el valor mas pequeño entre las dos opciones*/
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem;
+  border-radius: 1rem;
+}
+/* 2) DIRECCIÓN IZQUIERDA — IMAGEN DERECHA */
+.fila-ubicacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  gap: 40px;
+}
+
+.direccion {
+  flex: 1;
+}
+.img-ubicacion {
+  width: 450px;
+}
+.campo .mensaje-class{
+  border: none;
+  padding: 1.5rem;
+  width: 100%;
+  height: 18rem;
+  border-radius: 0.5rem;
+  text-align: left;  
+}
+@media (min-width: 768px) {
+  .contenedor-campos {
+
+    display: grid;
+    grid-template-columns: 50% 50%;
+    column-gap: 1rem;
+    grid-template-rows: auto auto auto;
+  }
+
+  .campo:nth-child(3),
+  .campo:nth-child(4) {
+    grid-column: 1/3;
+  }
+}
+.formulario legend {
+
+  text-align: center;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding-bottom: 3rem;
+  color: var(--primario);
+}
+.campo {
+  margin-bottom: 1rem;
+}
+.campo label {
+  color: var(--oscuro);
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+.input-text {
+  width: 100%;
+  border: none;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+}
+.formulario fieldset {
+  border: none;
+}
+
+@media (min-width: 480px) {
+  .boton {
+    width: auto; /*Resetear el tamaño*/
+  }
+}
+.enviar .boton {
+  width: 100%;
+}
+.boton {
+  background-color: var(--verde);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+.boton:hover {
+  background-color: var(--verdeclaro);
+}
+
+/*whatsapp FLOTANTE*/
+
+.btn-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background-color: #1ae062;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.btn-whatsapp img {
+  width: 40px;
+  height: 40px;
+}
+
+.btn-whatsapp:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+
+.error{
+  text-align: center;
+  color: red;
+  text-transform: uppercase;
+  border: none;
+  padding: 10px 15px;
+  font-size: 14px;
+}
+.correcto{
+  text-align: center;
+  color: green;
+  text-transform: uppercase;
+  border: none;
+  padding: 10px 15px;
+  font-size: 14px;
+}

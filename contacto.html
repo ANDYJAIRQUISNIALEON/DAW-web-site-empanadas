@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desarrollo Web Tarea | 6-7</title>
+    <link rel="preload" href="css/normalize.css" />
+    <link href="css/normalize.css" rel="stylesheet" />
+    <link rel="preload" href="css/styles.css" as="style" />
+    <link href="css/styles.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Krub:wght@200;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1 class="titulo">
+        EMPANADAS DE VERDE<span> de Gleiber</span>
+      </h1>
+    </header>
+    <div class="nav-bg">
+      <nav class="navegacion-principal contenedor">
+        <a href="index.html">INICIO</a
+        ><!--Simula un enlace-->
+        <a href="menu.html">MENÚ</a>
+        <a href="contacto.html" class="activo">CONTACTO</a>
+      </nav>
+    </div>
+    <!--<img src="imagenes/portada_desarrollo_web.jpg" />-->
+    <main class="contenedor sombra">
+        <!--Si tengo un heading como primer hijo se recomienda hacer un section-->
+          <div class="iconos-contacto">
+              <img src="imagenes/verde.png" width="180" />
+          </div>
+          
+          <section class="contenedor-formulario">
+            <h2 class="titulo-seccion">Contacto</h2>
+            <div class="fila-contacto">
+              <div class="texto-contacto">
+                <p>
+                  Contáctanos para pedidos, consultas o precios.  
+                  Nuestras empanadas de verde caseras son preparadas al momento,  
+                  con sabor auténtico y familiar.
+                </p>
+              </div>
+
+    <form class="formulario">
+      <fieldset>
+        <legend>Contáctanos</legend>
+
+        <div class="contenedor-campos">
+          <div class="campo">
+            <label>Nombre</label>
+            <input class="input-text" type="text" placeholder="Tu nombre" id="nombre">
+          </div>
+
+          <div class="campo">
+            <label>Correo</label>
+            <input class="input-text" type="email" placeholder="Tu correo" id="email">
+          </div>
+
+          <div class="campo">
+            <label>Mensaje</label>
+            <textarea class="mensaje-class" id="mensaje" placeholder="Escribe tu mensaje..."></textarea>
+          </div>
+        </div>
+        <div class="enviar">
+          <input class="boton" type="submit" value="Enviar">
+        </div>
+      </fieldset>
+    </form>
+  </div>
+
+  <h2 class="titulo-seccion-dos">Ubicación</h2>
+
+  <div class="fila-ubicacion">
+    <div class="direccion">
+      <h4>- Dirección:</h4>
+      <img src="imagenes/map-pin.svg" width="30">
+      <label class="negrita">Luis Urdaneta y Tulcán</label>
+
+      <h4>- Teléfono:</h4>
+      <img src="imagenes/phone.svg" width="30">
+      <label class="negrita">0912345678 - 0987654321</label>
+    </div>
+
+    <img src="imagenes/ubicacion.png" class="img-ubicacion">
+  </div>
+</section>
+
+    </main>
+    <footer class="footer">
+      <ul class="social-icon">
+        <li class="icon-elem">
+          <a href="" class="icon">
+            <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+        </li>
+        <li class="icon-elem">
+          <a href="" class="icon-instagram">
+            <ion-icon name="logo-instagram"></ion-icon>
+          </a>
+        </li>
+      </ul>
+      <nav class="menu">
+        <div class="menu-elem">
+        <a href="index.html" class="menu-icon">INICIO</a>
+        </div>
+        <div class="menu-elem">
+        <a href="menu.html" class="menu-icon">MENU</a>
+        </div>
+        <div class="menu-elem">
+        <a href="contacto.html" class="menu-icon">CONTACTO</a>
+        </div>
+      </nav>
+      <p>
+      &copy; EMPANADAS DE VERDE de Gleiber | Todos los derechos reservados.
+      </p>
+    </footer>
+    <script  type = "module"  src = " https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js " > </script> 
+    <script nomodule src = " https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js " >   </script>
+    
+    <a href="https://wa.me/0987008075" class="btn-whatsapp" target="_blank">
+      <img src="imagenes/logo-whatsapp.svg" alt="WhatsApp">
+    </a>
+    <script src="js/script.js"></script>
+  </body>
+
+</html>
